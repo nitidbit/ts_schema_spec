@@ -12,6 +12,9 @@ parallel_run:
   - name: rspec
     shell: bundle exec rspec
 
+  - name: npm audit
+    shell: npm audit --audit-level=high
+
   - name: uncommitted git changes
     shell: git status && test -z "$(git status --porcelain)"
 
